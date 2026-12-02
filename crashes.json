@@ -323,6 +323,84 @@
       ]
     },
     {
+      "name": "dawnpolydium",
+      "fixtype": 1,
+      "fix": "Dawn (Feather Client) is incompatible with Polydium. Remove either Dawn or Polydium from your mods folder:\n%pathindicator%%profileroot%/mods/%pathindicator%",
+      "causes": [
+        {
+          "method": "contains",
+          "value": "from mod dawn"
+        },
+        {
+          "method": "contains",
+          "value": "already redirected by mixins.polydium.json"
+        }
+      ]
+    },
+    {
+      "name": "dawnpolydiumsort",
+      "fixtype": 1,
+      "fix": "Dawn (Feather Client) is incompatible with Polydium. Remove either Dawn or Polydium from your mods folder:\n%pathindicator%%profileroot%/mods/%pathindicator%",
+      "causes": [
+        {
+          "method": "contains",
+          "value": "MixinSortSharedOrder from mod polydium"
+        },
+        {
+          "method": "contains",
+          "value": "merged by gg.dawn.feather"
+        }
+      ]
+    },
+    {
+      "name": "lunarpolydium",
+      "fixtype": 1,
+      "fix": "Lunar Client is incompatible with Polydium. Remove Polydium from your Lunar Client mods, or use OneClient (the Polyfrost modpack) instead.",
+      "causes": [
+        {
+          "method": "contains",
+          "value": "MixinKeepVulkanOptions from mod polydium failed injection check"
+        },
+        {
+          "method": "contains",
+          "value": "com.moonsworth.lunar"
+        }
+      ]
+    },
+    {
+      "name": "lunaroneconfigui",
+      "fixtype": 1,
+      "fix": "Lunar Client fails to load parts of OneConfig, so the OneConfig UI cannot open. This is a Lunar Client issue and cannot be fixed from your side. Use OneClient (the Polyfrost modpack) or another launcher to use OneConfig.",
+      "causes": [
+        {
+          "method": "contains",
+          "value": "FatalIchorError: [Genesis] Failed to write class org/polyfrost/"
+        }
+      ]
+    },
+    {
+      "name": "client-dawn",
+      "fixtype": 2,
+      "fix": "Using Polyfrost mods on clients like Dawn (Feather) is not supported. If you're having an issue, please check whether you can reproduce it on OneClient (the Polyfrost modpack) first.",
+      "causes": [
+        {
+          "method": "contains",
+          "value": "Client brand changed to 'Dawn"
+        }
+      ]
+    },
+    {
+      "name": "client-lunar",
+      "fixtype": 2,
+      "fix": "Using Polyfrost mods on clients like Lunar Client is not supported. If you're having an issue, please check whether you can reproduce it on OneClient (the Polyfrost modpack) first.",
+      "causes": [
+        {
+          "method": "contains",
+          "value": "com.moonsworth.lunar"
+        }
+      ]
+    },
+    {
       "fixtype": 1,
       "fix": "Looks like you have a corrupted Forge installation.\nReinstall Forge <https://files.minecraftforge.net/net/minecraftforge/forge/index_1.8.9.html>",
       "causes": [
